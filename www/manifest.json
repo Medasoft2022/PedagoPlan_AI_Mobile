@@ -1,0 +1,12 @@
+{
+  "name": "PedagoPlan AI",
+  "short_name": "PedagoPlan",
+  "description": "نظام التخطيط البيداغوجي وإعداد الدروس والسيناريوهات للتكوين المهني",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#281653",
+  "theme_color": "#281653",
+  "icons": []
+}

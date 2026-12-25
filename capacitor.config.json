@@ -1,0 +1,12 @@
+{
+  "appId": "com.pedagoplan.ai.mobile",
+  "appName": "PedagoPlan AI",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#281653"
+  }
+}
