@@ -27,7 +27,7 @@ jobs:
         uses: android-actions/setup-android@v3
 
       - name: Install Capacitor dependencies
-        run: npm install
+        run: npm ci
 
       - name: Generate Android project & sync web assets
         run: |

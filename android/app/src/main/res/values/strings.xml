@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PedagoPlan AI</string>
+    <string name="title_activity_main">PedagoPlan AI</string>
+    <string name="package_name">com.pedagoplan.ai.mobile</string>
+    <string name="custom_url_scheme">com.pedagoplan.ai.mobile</string>
+</resources>
